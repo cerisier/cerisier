@@ -1,4 +1,4 @@
-I'm Corentin, a programmer based in Paris, France and Tokyo, Japan.
+I'm Corentin, a programmer based in Paris and Tokyo.
 
 I co-created [Hermetic Build](https://hermeticbuild.com), where we build tools to make builds hermetic and reproducible, whether they run on a laptop or across a fleet of remote workers.
 
