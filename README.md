@@ -2,7 +2,7 @@ I'm Corentin, a programmer based in Paris, France and Tokyo, Japan.
 
 I co-created [Hermetic Build](https://hermeticbuild.com), where we build tools to make builds hermetic and reproducible, whether they run on a laptop or across a fleet of remote workers.
 
-I'm particularly interested in compilers, toolchains, build systems, build engineering, developer experience and machine learning infrastructure.
+My interests lie at the intersection of product engineering, build engineering, developer experience and machine learning infrastructure.
 
 I helped build [Zenly](https://zenly.com/), [amo](https://amo.co), [ZML](https://github.com/zml) and [Anjunabeats](https://anjunabeats.com/).
 
