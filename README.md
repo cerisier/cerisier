@@ -8,7 +8,7 @@ I helped build [Zenly](https://zenly.com/), [amo](https://amo.co), [ZML](https:/
 
 ### Open source
 
-- [hermetic-llvm](https://github.com/hermeticbuild/hermetic-llvm) — A shared LLVM toolchain for Bazel that lets different languages use the same linker, runtimes and target libraries.
+- [hermetic-llvm](https://github.com/hermeticbuild/hermetic-llvm) — A shared LLVM toolchain for Bazel that orchestrates the full set of LLVM capabilities.
 - [rules_zig](https://github.com/hermeticbuild/rules_zig) — Bazel rules for building Zig alongside other languages.
 - [rules_rs](https://github.com/hermeticbuild/rules_rs) — Build Rust projects with Bazel using Cargo.lock and hermetic Rust toolchains.
 - [and more…](https://github.com/hermeticbuild)
