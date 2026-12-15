@@ -1,6 +1,6 @@
-I'm Corentin, a full-time open source programmer based in Paris, France and Tokyo, Japan.
+I'm Corentin, a programmer based in Paris, France and Tokyo, Japan.
 
-I co-created [@hermeticbuild](https://github.com/hermeticbuild), where we build tools to make builds hermetic and reproducible, whether they run on a laptop or across a fleet of remote workers.
+I co-created [Hermetic Build](https://hermeticbuild.com), where we build tools to make builds hermetic and reproducible, whether they run on a laptop or across a fleet of remote workers.
 
 I'm particularly interested in compilers, toolchains, build systems, build engineering, developer experience and machine learning infrastructure.
 
