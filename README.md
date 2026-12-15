@@ -4,7 +4,7 @@ I co-created [Hermetic Build](https://hermeticbuild.com), where we build tools t
 
 My interests lie at the intersection of product engineering, build engineering, developer experience and machine learning infrastructure.
 
-I helped build [Zenly](https://zenly.com/), [amo](https://amo.co), [ZML](https://github.com/zml) and [Anjunabeats](https://anjunabeats.com/).
+I helped build [Zenly](https://zenly.com/), [amo](https://amo.co), [ZML](https://zml.ai) and [Anjunabeats](https://anjunabeats.com/).
 
 ### Open source
 
