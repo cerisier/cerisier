@@ -19,6 +19,8 @@ I also contribute to [LLVM](https://github.com/llvm/llvm-project) and [Bazel](ht
 
 If you or your team rely on hermetic-llvm, consider [sponsoring my work on it](https://github.com/sponsors/cerisier). 💚
 
+If you're unable to sponsor me financially, a shout-out in your project's README, a blog post, a tweet, or simply a few kind words about my work would also be deeply appreciated.
+
 ---
 
 <img src="userbars/linux.png" alt="" /><br />
